@@ -178,10 +178,6 @@ void drawboard(char a[][3], int player, int mode, int row, int col) {
 	system("cls");
 	printf("Tic-Tac-Toe game\n\n");
 	printf("player1 - X, player2 - O\n\n");
-	COORD coord;
-	coord.X = 0;
-	coord.Y = 4;
-	SetConsoleCursorPosition(GetStdHandle(STD_OUTPUT_HANDLE), coord);
 	int num = 1;
 	printf("----- ----- -----\n");
 	for (int i = 0; i < row; i++) {
